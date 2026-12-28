@@ -268,7 +268,7 @@
         "https://github.com/BriocheMasquee/a-translator"
       ],
       [
-        "Dernière release des lanceurs (macOS et Windows)",
+        "Télécharger la dernière release",
         "https://github.com/BriocheMasquee/a-translator/releases/latest"
       ]
     ],
@@ -288,13 +288,12 @@
           "https://github.com/BriocheMasquee/a-translator"
         ],
         [
-          "Latest launcher release (macOS and Windows)",
+          "Download the latest release",
           "https://github.com/BriocheMasquee/a-translator/releases/latest"
         ]
       ],
       "langNote": "Translation languages; English is the source language.",
-      "screenshotAlt": "A-Translator v2.6.1 interface: community dictionary management and stack",
-      "screenshotCaption": "Interface preview v2.6.1 · Click to enlarge"
+      "screenshotAlt": "A-Translator v2.6.1 interface: community dictionary management and stack"
     },
     "languages": [
       "FR",
@@ -307,8 +306,7 @@
     "image": "assets/images/a-translator.jpg",
     "versionPrimary": true,
     "screenshot": "assets/images/a-translator-interface.webp",
-    "screenshotAlt": "Interface d’A-Translator v2.6.1 : gestion et pile de dictionnaires communautaires",
-    "screenshotCaption": "Aperçu de l’interface v2.6.1 · Cliquer pour agrandir"
+    "screenshotAlt": "Interface d’A-Translator v2.6.1 : gestion et pile de dictionnaires communautaires"
   },
   "ankhless": {
     "id": "ankhless",
