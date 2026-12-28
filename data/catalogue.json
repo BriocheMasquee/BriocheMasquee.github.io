@@ -258,10 +258,10 @@
     "tag": "Extension",
     "platform": "Alchemy",
     "stage": "Script 2.3.0",
-    "type": "Script Chrome (Tampermonkey) · Lanceurs pour l’application officielle Alchemy VTT (macOS, Windows bêta)",
+    "type": "Script Chrome (Tampermonkey)\nLanceurs macOS, Windows (nécessite l'app officielle)",
     "summary": "Extension non officielle traduisant l’interface d’Alchemy VTT à l’aide de dictionnaires communautaires, sans traduire les contenus sous droits d’auteur.",
     "text": "A-Translator traduit localement l’interface utilisateur d’Alchemy VTT et sa terminologie à l’aide de dictionnaires communautaires. Il ne traduit ni ne débloque les contenus de jeu protégés par le droit d’auteur et ne modifie pas les serveurs d’Alchemy.",
-    "version": "Script publié 2.3.0 · Lanceurs : 26/12/2026",
+    "version": "Script v 2.3.0\nDictionnaire v 4.4",
     "links": [
       [
         "Dépôt GitHub",
@@ -277,10 +277,10 @@
     "en": {
       "tag": "Extension",
       "stage": "Script 2.3.0",
-      "type": "Chrome userscript (Tampermonkey) · Launchers for the official Alchemy VTT app (macOS, Windows beta)",
+      "type": "Chrome userscript (Tampermonkey)\nmacOS, Windows launchers (requires the official app)",
       "summary": "Unofficial extension that translates the Alchemy VTT interface using community dictionaries, without translating copyrighted content.",
       "text": "A-Translator locally translates the Alchemy VTT user interface and its terminology using community dictionaries. It does not translate or unlock copyrighted game content, nor does it modify Alchemy’s servers.",
-      "version": "Published script 2.3.0 · Launchers: 26 Dec 2026",
+      "version": "Script v 2.3.0\nDictionary v 4.4",
       "alt": "Illustration of a globe and layered dictionaries",
       "links": [
         [
@@ -292,7 +292,6 @@
           "https://github.com/BriocheMasquee/a-translator/releases/latest"
         ]
       ],
-      "langNote": "Translation languages; English is the source language.",
       "screenshotAlt": "A-Translator v2.6.1 interface: community dictionary management and stack"
     },
     "languages": [
@@ -302,7 +301,6 @@
       "PL",
       "PT-BR"
     ],
-    "langNote": "Langues de traduction ; l’anglais est la langue source.",
     "image": "assets/images/a-translator.jpg",
     "versionPrimary": true,
     "screenshot": "assets/images/a-translator-interface.webp",
