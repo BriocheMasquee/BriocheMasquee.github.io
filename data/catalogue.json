@@ -257,27 +257,18 @@
     "cat": "VTT",
     "tag": "Extension",
     "platform": "Alchemy",
-    "stage": "Disponible",
-    "type": "Alchemy VTT · navigateur, macOS, Windows (bêta)",
-    "summary": "Traduction communautaire de l’interface et de la terminologie d’Alchemy VTT.",
-    "text": "A-Translator propose une traduction locale et non officielle d’Alchemy VTT, à l’aide de dictionnaires communautaires. Chacun peut choisir sa langue et compléter les traductions. L’outil ne modifie pas les serveurs d’Alchemy.",
-    "features": [
-      "Interface : français, espagnol, néerlandais, polonais et portugais du Brésil ; certaines traductions attendent une relecture native.",
-      "Dictionnaires de systèmes et corrections personnelles.",
-      "Script de navigateur et lanceur macOS ; lanceur Windows en bêta."
-    ],
-    "version": "Script 2.3.0 · dictionnaires 4.2",
+    "stage": "Script 2.3.0",
+    "type": "Script Chrome (Tampermonkey) · Lanceurs pour l’application officielle Alchemy VTT (macOS, Windows bêta)",
+    "summary": "Extension non officielle traduisant l’interface d’Alchemy VTT à l’aide de dictionnaires communautaires, sans traduire les contenus sous droits d’auteur.",
+    "text": "A-Translator traduit localement l’interface utilisateur d’Alchemy VTT et sa terminologie à l’aide de dictionnaires communautaires. Il ne traduit ni ne débloque les contenus de jeu protégés par le droit d’auteur et ne modifie pas les serveurs d’Alchemy.",
+    "version": "Script publié 2.3.0 · Lanceurs : 26/12/2026",
     "links": [
-      [
-        "Documentation en français",
-        "https://github.com/BriocheMasquee/a-translator/blob/main/README.fr.md"
-      ],
       [
         "Dépôt GitHub",
         "https://github.com/BriocheMasquee/a-translator"
       ],
       [
-        "Dernière version",
+        "Dernière release des lanceurs (macOS et Windows)",
         "https://github.com/BriocheMasquee/a-translator/releases/latest"
       ]
     ],
@@ -285,36 +276,25 @@
     "alt": "Globe et dictionnaires superposés",
     "en": {
       "tag": "Extension",
-      "stage": "Available",
-      "type": "Alchemy VTT · browser, macOS, Windows (beta)",
-      "summary": "Community translation of the Alchemy VTT interface and game terminology.",
-      "text": "A-Translator offers unofficial local translation of Alchemy VTT using community-maintained dictionaries. Users can choose their language and add to translations. The tool does not modify Alchemy’s servers.",
-      "features": [
-        "Interface translations: French, Spanish, Dutch, Polish and Brazilian Portuguese; some translations still need native-speaker review.",
-        "Game system dictionaries and personal overrides.",
-        "Browser script and macOS launcher; Windows launcher in beta."
-      ],
-      "version": "Script 2.3.0 · dictionaries 4.2",
+      "stage": "Script 2.3.0",
+      "type": "Chrome userscript (Tampermonkey) · Launchers for the official Alchemy VTT app (macOS, Windows beta)",
+      "summary": "Unofficial extension that translates the Alchemy VTT interface using community dictionaries, without translating copyrighted content.",
+      "text": "A-Translator locally translates the Alchemy VTT user interface and its terminology using community dictionaries. It does not translate or unlock copyrighted game content, nor does it modify Alchemy’s servers.",
+      "version": "Published script 2.3.0 · Launchers: 26 Dec 2026",
       "alt": "Illustration of a globe and layered dictionaries",
       "links": [
-        [
-          "English documentation",
-          "https://github.com/BriocheMasquee/a-translator"
-        ],
-        [
-          "French documentation",
-          "https://github.com/BriocheMasquee/a-translator/blob/main/README.fr.md"
-        ],
         [
           "GitHub repository",
           "https://github.com/BriocheMasquee/a-translator"
         ],
         [
-          "Latest release",
+          "Latest launcher release (macOS and Windows)",
           "https://github.com/BriocheMasquee/a-translator/releases/latest"
         ]
       ],
-      "langNote": "Translation languages; English is the source language."
+      "langNote": "Translation languages; English is the source language.",
+      "screenshotAlt": "A-Translator v2.6.1 interface: community dictionary management and stack",
+      "screenshotCaption": "Interface preview v2.6.1 · Click to enlarge"
     },
     "languages": [
       "FR",
@@ -324,7 +304,11 @@
       "PT-BR"
     ],
     "langNote": "Langues de traduction ; l’anglais est la langue source.",
-    "image": "assets/images/a-translator.jpg"
+    "image": "assets/images/a-translator.jpg",
+    "versionPrimary": true,
+    "screenshot": "assets/images/a-translator-interface.webp",
+    "screenshotAlt": "Interface d’A-Translator v2.6.1 : gestion et pile de dictionnaires communautaires",
+    "screenshotCaption": "Aperçu de l’interface v2.6.1 · Cliquer pour agrandir"
   },
   "ankhless": {
     "id": "ankhless",
