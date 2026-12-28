@@ -1,0 +1,356 @@
+{
+  "campagnol": {
+    "id": "campagnol",
+    "title": "Campagnol",
+    "cat": "Logiciels",
+    "tag": "Logiciel",
+    "stage": "V1 en finition",
+    "type": "macOS · iPhone · iPad",
+    "summary": "Bibliothèque JDR, campagnes, chronique et dés dans une application pour joueurs et meneurs.",
+    "text": "Campagnol est une application pour les rôlistes, en particulier les meneurs de jeu. Sa bibliothèque permet de classer les livres et PDF par gamme, édition et langue, de suivre les ouvrages lus, joués ou maîtrisés, les envies et les prêts, et d’importer sa collection depuis un tableur.",
+    "features": [
+      "Bibliothèque : collection, statuts, souhaits, prêts et import depuis un tableur.",
+      "Campagnes et séances : joueurs, personnages, présences, notes et résumé « Précédemment… ».",
+      "Fin de séance : moments forts, répliques cultes et hauts faits.",
+      "Chronique : heures jouées, systèmes pratiqués et personnages tombés.",
+      "Lanceur de dés : formules, avantage, désavantage et historique."
+    ],
+    "extra": "V1 fonctionnelle, en préparation pour l’App Store : relecture, tests d’interface et vérification du nom. SwiftUI et SwiftData ; données sur l’appareil, sans compte ni serveur. VoiceOver, grandes tailles de texte et contrastes audités. 97 tests automatisés (bilan de développement communiqué).",
+    "links": [
+      [
+        "Dépôt GitHub",
+        "https://github.com/BriocheMasquee/campagnol"
+      ]
+    ],
+    "license": "MIT",
+    "alt": "Illustration de campagnol, livres et dés",
+    "en": {
+      "title": "Campagnol",
+      "tag": "App",
+      "stage": "V1 nearing completion",
+      "type": "macOS · iPhone · iPad",
+      "summary": "RPG library, campaigns, chronicle and dice in one app for players and game masters.",
+      "text": "Campagnol is an app for tabletop roleplayers, particularly game masters. Its library organises books and PDFs by game line, edition and language, tracks books read, played or run, wishlists and loans, and imports collections from spreadsheets.",
+      "features": [
+        "Library: collection, reading and play status, wishlist, loans and spreadsheet import.",
+        "Campaigns and sessions: players, characters, attendance, notes and a “Previously…” recap.",
+        "End of session: highlights, memorable quotes and character achievements.",
+        "Chronicle: hours played, systems played and fallen characters.",
+        "Dice roller: expressions, advantage, disadvantage and history."
+      ],
+      "extra": "V1 is functional and being prepared for the App Store: proofreading, UI testing and name check. SwiftUI and SwiftData; data stays on the device, with no account or server. VoiceOver, larger text and contrast have been audited. 97 automated tests (reported development figure).",
+      "alt": "Illustration of a vole, books and dice",
+      "links": [
+        [
+          "GitHub repository",
+          "https://github.com/BriocheMasquee/campagnol"
+        ]
+      ],
+      "langNote": "French confirmed in previews; other languages to be confirmed."
+    },
+    "languages": [
+      "FR"
+    ],
+    "langNote": "Français visible dans les captures ; autres langues à confirmer.",
+    "image": "assets/images/campagnol.jpg"
+  },
+  "sotdl": {
+    "id": "sotdl",
+    "title": "L’Ombre du Seigneur Démon",
+    "cat": "VTT",
+    "tag": "Système",
+    "platform": "EncounterPlus",
+    "stage": "Dépôt public",
+    "type": "EncounterPlus",
+    "summary": "Système de jeu non officiel pour EncounterPlus.",
+    "text": "Adaptation de Shadow of the Demon Lord pour la table virtuelle EncounterPlus. Le dépôt fournit le système permettant de jouer dans cet environnement.",
+    "links": [
+      [
+        "Dépôt et documentation",
+        "https://github.com/BriocheMasquee/sotdl"
+      ]
+    ],
+    "license": "MIT (code)",
+    "alt": "Ruines de dark fantasy, lanterne et épée",
+    "en": {
+      "title": "Shadow of the Demon Lord",
+      "tag": "System",
+      "stage": "Public repository",
+      "type": "EncounterPlus",
+      "summary": "Unofficial game system for EncounterPlus.",
+      "text": "An adaptation of Shadow of the Demon Lord for the EncounterPlus virtual tabletop. The repository provides the game system for this environment.",
+      "alt": "Original dark fantasy ruins with a lantern and sword",
+      "links": [
+        [
+          "Repository and documentation",
+          "https://github.com/BriocheMasquee/sotdl"
+        ]
+      ]
+    },
+    "languages": [],
+    "image": "assets/images/sotdl.jpg"
+  },
+  "edb": {
+    "id": "edb",
+    "title": "Explorateurs de Bruines",
+    "cat": "VTT",
+    "tag": "Système",
+    "platform": "EncounterPlus",
+    "stage": "Dépôt public",
+    "type": "EncounterPlus",
+    "summary": "Système pour jouer à Explorateurs de Bruines sur EncounterPlus.",
+    "text": "Un système de jeu dédié à Explorateurs de Bruines, conçu pour EncounterPlus. Les informations d’installation et les fichiers disponibles sont regroupés dans le dépôt.",
+    "links": [
+      [
+        "Dépôt et documentation",
+        "https://github.com/BriocheMasquee/edb"
+      ]
+    ],
+    "license": "MIT (code)",
+    "alt": "Explorateurs traversant un marais brumeux",
+    "en": {
+      "tag": "System",
+      "stage": "Public repository",
+      "type": "EncounterPlus",
+      "summary": "Game system for Explorateurs de Bruines on EncounterPlus.",
+      "text": "A dedicated game system for Explorateurs de Bruines, designed for EncounterPlus. The repository contains the installation information and available files.",
+      "alt": "Illustration of explorers crossing a misty marsh",
+      "links": [
+        [
+          "Repository and documentation",
+          "https://github.com/BriocheMasquee/edb"
+        ]
+      ]
+    },
+    "languages": [],
+    "image": "assets/images/edb.jpg"
+  },
+  "tftl": {
+    "id": "tftl",
+    "title": "Tales from the Loop",
+    "cat": "VTT",
+    "tag": "Système",
+    "platform": "EncounterPlus",
+    "stage": "Disponible",
+    "type": "EncounterPlus ≥ 5.3.0",
+    "summary": "Tales from the Loop et Things from the Flood, en français et en anglais.",
+    "text": "Un système non officiel pour les deux jeux, avec fiches interactives adaptées aux enfants et adolescents, jets depuis les fiches, création guidée et bilan du mystère. Il propose la structure de jeu, sans reproduire les livres ni leur contenu.",
+    "features": [
+      "Deux univers avec thèmes dédiés.",
+      "Fiches et jets interactifs.",
+      "Interface FR / EN."
+    ],
+    "version": "0.1.0",
+    "links": [
+      [
+        "Dépôt et documentation",
+        "https://github.com/BriocheMasquee/tftl"
+      ],
+      [
+        "Dernière version",
+        "https://github.com/BriocheMasquee/tftl/releases/latest"
+      ]
+    ],
+    "license": "MIT (code)",
+    "alt": "Vélos et structure scientifique mystérieuse",
+    "en": {
+      "tag": "System",
+      "stage": "Available",
+      "type": "EncounterPlus ≥ 5.3.0",
+      "summary": "Tales from the Loop and Things from the Flood, in French and English.",
+      "text": "An unofficial system for both games, with interactive sheets for kids and teens, rolls from character sheets, guided character creation and mystery wrap-up. It provides the gameplay structure without reproducing the books or their contents.",
+      "features": [
+        "Dedicated themes for both games.",
+        "Interactive character sheets and rolls.",
+        "French and English interface."
+      ],
+      "alt": "Original illustration of bicycles and a mysterious scientific structure",
+      "links": [
+        [
+          "Repository and documentation",
+          "https://github.com/BriocheMasquee/tftl"
+        ],
+        [
+          "Latest release",
+          "https://github.com/BriocheMasquee/tftl/releases/latest"
+        ]
+      ]
+    },
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "image": "assets/images/tftl.jpg"
+  },
+  "sotdl-help": {
+    "id": "sotdl-help",
+    "title": "Modules d’aide — SotDL",
+    "cat": "VTT",
+    "tag": "Module",
+    "platform": "EncounterPlus",
+    "stage": "Dépôt public",
+    "type": "EncounterPlus",
+    "summary": "Modules d’aide pour le système L’Ombre du Seigneur Démon.",
+    "text": "Un dépôt distinct contenant des modules d’aide pour le système Shadow of the Demon Lord sur EncounterPlus.",
+    "links": [
+      [
+        "Dépôt et documentation",
+        "https://github.com/BriocheMasquee/sotdl-help"
+      ]
+    ],
+    "alt": "Grimoire ouvert et plume",
+    "en": {
+      "title": "Help modules — SotDL",
+      "tag": "Module",
+      "stage": "Public repository",
+      "type": "EncounterPlus",
+      "summary": "Help modules for the Shadow of the Demon Lord system.",
+      "text": "A separate repository containing help modules for the Shadow of the Demon Lord system on EncounterPlus.",
+      "alt": "Illustration of an open grimoire and quill",
+      "links": [
+        [
+          "Repository and documentation",
+          "https://github.com/BriocheMasquee/sotdl-help"
+        ]
+      ]
+    },
+    "languages": [],
+    "image": "assets/images/sotdl-help.jpg"
+  },
+  "module-packer": {
+    "id": "module-packer",
+    "title": "Module Packer Extended",
+    "cat": "VTT",
+    "tag": "Outil",
+    "platform": "EncounterPlus",
+    "stage": "Dépôt public",
+    "type": "EncounterPlus V5",
+    "summary": "Outil de préparation de modules pour EncounterPlus V5.",
+    "text": "Une version étendue de Module Packer, destinée à la création de modules pour EncounterPlus V5. Le dépôt rassemble les informations techniques et les fichiers du projet.",
+    "links": [
+      [
+        "Dépôt et documentation",
+        "https://github.com/BriocheMasquee/module-packer-extended"
+      ]
+    ],
+    "alt": "Tuiles de donjon et outils de création",
+    "en": {
+      "tag": "Tool",
+      "stage": "Public repository",
+      "type": "EncounterPlus V5",
+      "summary": "A tool for preparing modules for EncounterPlus V5.",
+      "text": "An extended edition of Module Packer for creating modules in EncounterPlus V5. The repository brings together technical information and project files.",
+      "alt": "Illustration of organised dungeon tiles and tools",
+      "links": [
+        [
+          "Repository and documentation",
+          "https://github.com/BriocheMasquee/module-packer-extended"
+        ]
+      ]
+    },
+    "languages": [],
+    "image": "assets/images/module-packer.jpg"
+  },
+  "a-translator": {
+    "id": "a-translator",
+    "title": "A-Translator",
+    "cat": "VTT",
+    "tag": "Extension",
+    "platform": "Alchemy",
+    "stage": "Disponible",
+    "type": "Alchemy VTT · navigateur, macOS, Windows (bêta)",
+    "summary": "Traduction communautaire de l’interface et de la terminologie d’Alchemy VTT.",
+    "text": "A-Translator propose une traduction locale et non officielle d’Alchemy VTT, à l’aide de dictionnaires communautaires. Chacun peut choisir sa langue et compléter les traductions. L’outil ne modifie pas les serveurs d’Alchemy.",
+    "features": [
+      "Interface : français, espagnol, néerlandais, polonais et portugais du Brésil ; certaines traductions attendent une relecture native.",
+      "Dictionnaires de systèmes et corrections personnelles.",
+      "Script de navigateur et lanceur macOS ; lanceur Windows en bêta."
+    ],
+    "version": "Script 2.3.0 · dictionnaires 4.2",
+    "links": [
+      [
+        "Documentation en français",
+        "https://github.com/BriocheMasquee/a-translator/blob/main/README.fr.md"
+      ],
+      [
+        "Dépôt GitHub",
+        "https://github.com/BriocheMasquee/a-translator"
+      ],
+      [
+        "Dernière version",
+        "https://github.com/BriocheMasquee/a-translator/releases/latest"
+      ]
+    ],
+    "license": "MIT",
+    "alt": "Globe et dictionnaires superposés",
+    "en": {
+      "tag": "Extension",
+      "stage": "Available",
+      "type": "Alchemy VTT · browser, macOS, Windows (beta)",
+      "summary": "Community translation of the Alchemy VTT interface and game terminology.",
+      "text": "A-Translator offers unofficial local translation of Alchemy VTT using community-maintained dictionaries. Users can choose their language and add to translations. The tool does not modify Alchemy’s servers.",
+      "features": [
+        "Interface translations: French, Spanish, Dutch, Polish and Brazilian Portuguese; some translations still need native-speaker review.",
+        "Game system dictionaries and personal overrides.",
+        "Browser script and macOS launcher; Windows launcher in beta."
+      ],
+      "version": "Script 2.3.0 · dictionaries 4.2",
+      "alt": "Illustration of a globe and layered dictionaries",
+      "links": [
+        [
+          "English documentation",
+          "https://github.com/BriocheMasquee/a-translator"
+        ],
+        [
+          "French documentation",
+          "https://github.com/BriocheMasquee/a-translator/blob/main/README.fr.md"
+        ],
+        [
+          "GitHub repository",
+          "https://github.com/BriocheMasquee/a-translator"
+        ],
+        [
+          "Latest release",
+          "https://github.com/BriocheMasquee/a-translator/releases/latest"
+        ]
+      ],
+      "langNote": "Translation languages; English is the source language."
+    },
+    "languages": [
+      "FR",
+      "ES",
+      "NL",
+      "PL",
+      "PT-BR"
+    ],
+    "langNote": "Langues de traduction ; l’anglais est la langue source.",
+    "image": "assets/images/a-translator.jpg"
+  },
+  "ankhless": {
+    "id": "ankhless",
+    "title": "ANKHLESS",
+    "cat": "JDR",
+    "tag": "JDR",
+    "stage": "Alpha",
+    "type": "Jeu de rôle",
+    "summary": "Un JDR d’horreur cosmique dans une Égypte antique en perdition.",
+    "text": "Un jeu de rôle dans une Égypte antique uchronique, hantée par une menace cosmique. Cette fiche reste en préparation, dans l’attente d’une décision de partage des documents.",
+    "links": [],
+    "alt": "Divinité égyptienne face à une éclipse, en gravure",
+    "en": {
+      "tag": "RPG",
+      "stage": "Alpha",
+      "type": "Roleplaying game",
+      "summary": "A cosmic horror RPG set in an ancient Egypt in decline.",
+      "text": "A roleplaying game set in an alternate ancient Egypt threatened by cosmic forces. This page is still being prepared, pending a decision on sharing the documents.",
+      "alt": "Illustration of an Egyptian deity facing an eclipse",
+      "links": [],
+      "langNote": "Language of the current known alpha documents."
+    },
+    "languages": [
+      "FR"
+    ],
+    "langNote": "Langue des documents alpha actuellement connus.",
+    "image": "assets/images/ankhless.jpg"
+  }
+}

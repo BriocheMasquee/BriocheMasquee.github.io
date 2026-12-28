@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Brioche Masquée — Créations</title>
+<meta name="description" content="Un catalogue indépendant de logiciels, outils VTT et créations pour le jeu de rôle.">
+<link rel="icon" href="assets/images/brioche.jpg" type="image/jpeg">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="header"><nav class="wrap nav" aria-label="Navigation principale">
+<a class="brand" href="#accueil"><img src="assets/images/brioche.jpg" alt=""><span>La Brioche Masquée</span></a>
+<div class="navlinks"><span class="discord-pending" id="discord" aria-label="Discord, serveur à venir"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.7 5.2a17 17 0 0 0-4.1-1.3l-.5 1a15 15 0 0 0-6.2 0l-.5-1a17 17 0 0 0-4.1 1.3C1.7 9 1 12.6 1.4 16.2a16 16 0 0 0 5 2.5l1-1.6-1.5-.7.4-.3a12 12 0 0 0 11.4 0l.4.3-1.5.7 1 1.6a16 16 0 0 0 5-2.5c.5-4.2-.7-7.7-2.9-11ZM8.6 14.5c-1 0-1.8-1-1.8-2.1s.8-2.1 1.8-2.1 1.8 1 1.8 2.1-.8 2.1-1.8 2.1Zm6.8 0c-1 0-1.8-1-1.8-2.1s.8-2.1 1.8-2.1 1.2 1 1.2 2.1-.8 2.1-1.8 2.1Z"/></svg><span>Discord</span><small>À venir</small></span></div>
+<div class="language-switch" role="group" aria-label="Langue du site / Website language"><button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button></div><button class="theme" id="theme" aria-label="Activer le thème clair" title="Changer de thème">☀</button>
+</nav></header>
+<main id="accueil" class="wrap">
+<section class="hero" aria-labelledby="headline"><div><h1 id="headline">Des idées<br><em>bien levées.</em></h1><p>Logiciels, outils VTT et créations pour le jeu de rôle. Un espace pour découvrir et partager mes projets.</p><a class="solid" href="#projets">Explorer les créations <span aria-hidden="true">→</span></a></div><div class="hero-visual"><img src="assets/images/brioche.jpg" alt="Brioche dorée au masque noir, illustration gravée"></div></section>
+<section class="catalog" id="projets" aria-labelledby="projects-title">
+<div class="section-top"><div><h2 id="projects-title">Les créations.</h2><p class="count" id="count" aria-live="polite"></p></div><div class="controls"><div class="filters" aria-label="Filtrer par catégorie"><button class="filter" aria-pressed="true" data-filter="Tous">Tous</button><button class="filter" aria-pressed="false" data-filter="Logiciels">Logiciels</button><button class="filter" aria-pressed="false" data-filter="VTT">VTT</button><button class="filter" aria-pressed="false" data-filter="JDR">JDR</button></div><select class="platform-filter" id="platform" aria-label="Filtrer par plateforme VTT" hidden><option value="Toutes">Toutes les plateformes</option><option value="EncounterPlus">EncounterPlus</option><option value="Alchemy">Alchemy VTT</option></select><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="query" type="search" aria-label="Rechercher un projet" placeholder="Rechercher"></label></div></div>
+<div class="grid" id="grid"></div><p id="load-status" role="status">Chargement des créations…</p><noscript><p>Activez JavaScript pour consulter le catalogue. / Enable JavaScript to view the catalogue.</p></noscript><div id="empty" class="empty" hidden>Aucune création ne correspond à cette recherche. <button id="reset" class="filter">Tout afficher</button></div>
+</section>
+<section class="about" id="apropos"><h2>À propos</h2><p>La Brioche Masquée rassemble mes projets de développement et mes créations autour du jeu de rôle. C'est un espace indépendant d'expérimentation et de partage, où les projets évoluent librement. Les ressources et leurs conditions d'utilisation seront indiquées sur chaque fiche.</p></section>
+<footer class="footer"><span>La Brioche Masquée</span><a href="#accueil">Retour en haut ↑</a></footer>
+</main>
+<dialog id="detail" class="dialog" aria-labelledby="detailTitle"><div class="dtop"><img id="detailImg" alt=""><button class="close" id="close" aria-label="Fermer la fiche">×</button></div><div class="dcontent"><div class="meta"><span id="detailTag" class="tag"></span><span id="detailStatus" class="status"></span></div><h2 id="detailTitle"></h2><p id="detailText"></p><div class="info"><div><span id="typeLabel">Type</span><strong id="detailType"></strong></div><div><span id="stageLabel">Avancement</span><strong id="detailStage"></strong></div><div class="lang-info"><span id="languageLabel">Langues disponibles</span><strong id="detailLanguages"></strong><small id="detailLangNote"></small></div></div><div id="detailFeatures"></div><p id="detailExtra"></p><h3 id="resourceHeading">Ressources</h3><div class="resource" id="detailResources"></div></div></dialog>
+<script src="assets/js/site.js" defer></script></body></html>
