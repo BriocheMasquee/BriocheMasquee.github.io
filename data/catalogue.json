@@ -323,6 +323,58 @@
     "screenshot": "assets/images/a-translator-interface.webp",
     "screenshotAlt": "Interface d’A-Translator v2.6.1 : gestion et pile de dictionnaires communautaires"
   },
+  "a-organizer": {
+    "id": "a-organizer",
+    "title": "A-Organizer",
+    "cat": "VTT",
+    "tag": "Extension",
+    "platform": "Alchemy",
+    "stage": "Version 1.0.0",
+    "type": "Script pour navigateur (Tampermonkey)\nChrome, Edge et autres navigateurs Chromium",
+    "summary": "Extension non officielle pour trier, filtrer, masquer et réorganiser les éléments de votre bibliothèque Alchemy VTT.",
+    "text": "A-Organizer facilite la gestion de votre bibliothèque Alchemy VTT : masquez les univers, modules, parties et personnages inutilisés, triez-les, filtrez-les ou réorganisez-les par glisser-déposer. Consultez également les fiches d’information des modules sans les ouvrir. Les préférences sont enregistrées localement dans le navigateur ; aucun contenu du compte Alchemy n’est modifié ou supprimé.",
+    "version": "1.0.0",
+    "versionPrimary": true,
+    "languages": [
+      "EN"
+    ],
+    "langNote": "Traduction possible via A-Translator si le dictionnaire actif contient les textes d’A-Organizer.",
+    "links": [
+      [
+        "Dépôt GitHub",
+        "https://github.com/BriocheMasquee/a-organizer"
+      ],
+      [
+        "Télécharger la dernière release",
+        "https://github.com/BriocheMasquee/a-organizer/releases/latest"
+      ]
+    ],
+    "alt": "Illustration gravée d’un meuble de classement, de livres et de cartes",
+    "image": "assets/images/a-organizer.jpg",
+    "screenshot": "assets/images/a-organizer-interface.png",
+    "screenshotAlt": "Interface d’A-Organizer : bibliothèque de démonstration et barre de tri et de filtrage",
+    "en": {
+      "tag": "Extension",
+      "stage": "Version 1.0.0",
+      "type": "Browser userscript (Tampermonkey)\nChrome, Edge and other Chromium browsers",
+      "summary": "Unofficial extension for sorting, filtering, hiding and rearranging items in your Alchemy VTT library.",
+      "text": "A-Organizer makes your Alchemy VTT library easier to manage: hide unused universes, modules, games and characters, sort and filter them, or rearrange them by drag and drop. View module information without opening the modules. Preferences are stored locally in the browser; no Alchemy account content is modified or deleted.",
+      "version": "1.0.0",
+      "langNote": "Translation is possible through A-Translator when the active dictionary includes A-Organizer’s text.",
+      "links": [
+        [
+          "GitHub repository",
+          "https://github.com/BriocheMasquee/a-organizer"
+        ],
+        [
+          "Download the latest release",
+          "https://github.com/BriocheMasquee/a-organizer/releases/latest"
+        ]
+      ],
+      "alt": "Woodcut illustration of an index cabinet, books and cards",
+      "screenshotAlt": "A-Organizer interface: a demonstration library with sorting and filtering controls"
+    }
+  },
   "ankhless": {
     "id": "ankhless",
     "title": "ANKHLESS",
