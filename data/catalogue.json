@@ -56,39 +56,53 @@
   },
   "sotdl": {
     "id": "sotdl",
-    "title": "L’Ombre du Seigneur Démon",
+    "title": "SotDL System",
     "cat": "VTT",
     "tag": "Système",
     "platform": "EncounterPlus",
-    "stage": "Dépôt public",
-    "type": "EncounterPlus",
-    "summary": "Système de jeu non officiel pour EncounterPlus.",
-    "text": "Adaptation de Shadow of the Demon Lord pour la table virtuelle EncounterPlus. Le dépôt fournit le système permettant de jouer dans cet environnement.",
+    "stage": "Version 1.2.1",
+    "type": "Système pour EncounterPlus",
+    "summary": "Système fournissant la structure nécessaire pour jouer à Shadow of the Demon Lord dans la table virtuelle EncounterPlus.",
+    "text": "Système fournissant la structure nécessaire pour jouer à Shadow of the Demon Lord dans la table virtuelle EncounterPlus (fiches de personnages, de créatures, d’objets, de sorts…). Ce système ne contient pas de contenu protégé par le droit d’auteur. Le contenu doit être saisi manuellement dans la bibliothèque d’EncounterPlus ou provenir de modules que vous possédez.",
     "links": [
       [
-        "Dépôt et documentation",
+        "Dépôt GitHub",
         "https://github.com/BriocheMasquee/sotdl"
+      ],
+      [
+        "Site de l’éditeur",
+        "https://schwalbentertainment.com"
       ]
     ],
     "license": "MIT (code)",
     "alt": "Ruines de dark fantasy, lanterne et épée",
     "en": {
-      "title": "Shadow of the Demon Lord",
+      "title": "SotDL System",
       "tag": "System",
-      "stage": "Public repository",
-      "type": "EncounterPlus",
-      "summary": "Unofficial game system for EncounterPlus.",
-      "text": "An adaptation of Shadow of the Demon Lord for the EncounterPlus virtual tabletop. The repository provides the game system for this environment.",
+      "stage": "Version 1.2.1",
+      "type": "System for EncounterPlus",
+      "summary": "System providing the structure needed to play Shadow of the Demon Lord in the EncounterPlus virtual tabletop.",
+      "text": "System providing the structure needed to play Shadow of the Demon Lord in the EncounterPlus virtual tabletop (character, creature, item and spell sheets, etc.). This system does not contain copyrighted content. Content must be entered manually in the EncounterPlus library or imported from modules you own.",
       "alt": "Original dark fantasy ruins with a lantern and sword",
       "links": [
         [
-          "Repository and documentation",
+          "GitHub repository",
           "https://github.com/BriocheMasquee/sotdl"
+        ],
+        [
+          "Publisher’s website",
+          "https://schwalbentertainment.com"
         ]
-      ]
+      ],
+      "version": "1.2.1"
     },
-    "languages": [],
-    "image": "assets/images/sotdl.jpg"
+    "languages": [
+      "FR",
+      "EN"
+    ],
+    "image": "assets/images/sotdl.jpg",
+    "version": "1.2.1",
+    "versionPrimary": true
   },
   "edb": {
     "id": "edb",
