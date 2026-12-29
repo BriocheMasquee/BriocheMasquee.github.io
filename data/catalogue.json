@@ -330,15 +330,15 @@
     "tag": "Extension",
     "platform": "Alchemy",
     "stage": "Version 1.0.0",
-    "type": "Script pour navigateur (Tampermonkey)\nChrome, Edge et autres navigateurs Chromium",
+    "type": "Script pour navigateur (Tampermonkey)\nÉgalement inclus dans A-Toolbox",
     "summary": "Extension non officielle pour trier, filtrer, masquer et réorganiser les éléments de votre bibliothèque Alchemy VTT.",
-    "text": "A-Organizer facilite la gestion de votre bibliothèque Alchemy VTT : masquez les univers, modules, parties et personnages inutilisés, triez-les, filtrez-les ou réorganisez-les par glisser-déposer. Consultez également les fiches d’information des modules sans les ouvrir. Les préférences sont enregistrées localement dans le navigateur ; aucun contenu du compte Alchemy n’est modifié ou supprimé.",
+    "text": "A-Organizer facilite la gestion de votre bibliothèque Alchemy VTT : masquez les univers, modules, parties et personnages inutilisés. Triez, filtrez ou réorganisez-les. Consultez les fiches d’information des modules sans les ouvrir.",
     "version": "1.0.0",
     "versionPrimary": true,
     "languages": [
       "EN"
     ],
-    "langNote": "Traduction possible via A-Translator si le dictionnaire actif contient les textes d’A-Organizer.",
+    "langNote": "Traductions possibles en FR · ES · NL · PL · PT-BR si A-Translator est également installé.",
     "links": [
       [
         "Dépôt GitHub",
@@ -356,11 +356,11 @@
     "en": {
       "tag": "Extension",
       "stage": "Version 1.0.0",
-      "type": "Browser userscript (Tampermonkey)\nChrome, Edge and other Chromium browsers",
+      "type": "Browser userscript (Tampermonkey)\nAlso included in A-Toolbox",
       "summary": "Unofficial extension for sorting, filtering, hiding and rearranging items in your Alchemy VTT library.",
-      "text": "A-Organizer makes your Alchemy VTT library easier to manage: hide unused universes, modules, games and characters, sort and filter them, or rearrange them by drag and drop. View module information without opening the modules. Preferences are stored locally in the browser; no Alchemy account content is modified or deleted.",
+      "text": "A-Organizer makes your Alchemy VTT library easier to manage: hide unused universes, modules, games and characters. Sort, filter or rearrange them. View module information without opening the modules.",
       "version": "1.0.0",
-      "langNote": "Translation is possible through A-Translator when the active dictionary includes A-Organizer’s text.",
+      "langNote": "Translations available in FR · ES · NL · PL · PT-BR if A-Translator is also installed.",
       "links": [
         [
           "GitHub repository",
