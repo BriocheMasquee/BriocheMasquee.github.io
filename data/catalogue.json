@@ -94,7 +94,8 @@
           "https://schwalbentertainment.com"
         ]
       ],
-      "version": "1.2.1"
+      "version": "1.2.1",
+      "screenshotAlt": "Preview of the creature library and SotDL system sheets in EncounterPlus (version 1.2.0)"
     },
     "languages": [
       "FR",
@@ -102,7 +103,9 @@
     ],
     "image": "assets/images/sotdl.jpg",
     "version": "1.2.1",
-    "versionPrimary": true
+    "versionPrimary": true,
+    "screenshot": "assets/images/sotdl-interface.webp",
+    "screenshotAlt": "Aperçu de la bibliothèque de créatures et des fiches du système SotDL dans EncounterPlus (version 1.2.0)"
   },
   "edb": {
     "id": "edb",
